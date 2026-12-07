@@ -1,5 +1,5 @@
 # Ex.06 Book Front Cover Page Design
-## Date:
+## Date:26018825
 
 ## AIM:
 To design a book front cover page using HTML and CSS.
@@ -31,9 +31,45 @@ Insert the images in their appropriate places.
 Publish the website in the LocalHost.
 
 ## PROGRAM:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Front Cover</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'bookcover/style.css' %}">
+</head>
+<body>
+
+    <div class="book-cover">
+
+        <p class="top-text">A JOURNEY THROUGH KNOWLEDGE</p>
+
+        <h1>THE WORLD<br>OF<br>WONDERS</h1>
+
+        <div class="line"></div>
+
+        <p class="subtitle">
+            Discover the beauty of learning
+            and the secrets of the universe.
+        </p>
+
+        <div class="book-image">
+            <img src="{% static 'bookcover/images/book.jpg' %}" alt="Book">
+        </div>
+
+        <p class="author">BY JOHN SMITH</p>
+
+        <p class="bottom-text">LEARN • EXPLORE • DREAM</p>
+
+    </div>
+
+</body>
+</html>
+
 
 
 ## OUTPUT:
+<img width="1338" height="852" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/96765f46-0958-402c-b33d-e8a204ec07cb" />
 
 
 ## RESULT:
